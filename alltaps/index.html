@@ -207,7 +207,8 @@
   .feat { border-radius: 20px; background: var(--panel); border: 1px solid var(--line); padding: 24px; }
   .feat b { display: block; font: 800 18px/1.2 var(--display); text-transform: uppercase; margin-bottom: 8px; }
   .feat span { color: var(--dim); font-size: 16px; }
-  .feat i { display: block; width: 34px; height: 34px; border-radius: 10px; margin-bottom: 18px; background: linear-gradient(135deg, var(--heat), var(--cold-2)); }
+  .feat i { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; margin-bottom: 18px; background: linear-gradient(135deg, var(--heat), var(--cold-2)); color: #0b0c0d; }
+  .feat i svg { display: block; }
 
   .panel { border-radius: 24px; background: var(--panel); border: 1px solid var(--line); padding: clamp(24px, 3.5vw, 44px); }
   .panel h3 { font: 800 clamp(18px, 1.8vw, 24px)/1.15 var(--display); text-transform: uppercase; margin: 0 0 14px; }
@@ -320,12 +321,12 @@
         <p>Everything you need to keep score, and nothing you don't.</p>
       </div>
       <div class="feats">
-        <div class="feat"><i aria-hidden="true"></i><b>One tap per shot</b><span>A big counter with custom haptics.</span></div>
-        <div class="feat"><i aria-hidden="true"></i><b>9 or 18 holes</b><span>Pick your round length when you start.</span></div>
-        <div class="feat"><i aria-hidden="true"></i><b>Name the course</b><span>Speak the course name with dictation, or type it.</span></div>
-        <div class="feat"><i aria-hidden="true"></i><b>Save and resume</b><span>Save and exit mid-round, then resume right where you left off.</span></div>
-        <div class="feat"><i aria-hidden="true"></i><b>Illustrated scorecards</b><span>A beautiful illustrated scorecard for every round.</span></div>
-        <div class="feat"><i aria-hidden="true"></i><b>Share in a tap</b><span>Send it by Messages or Mail.</span></div>
+        <div class="feat"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3" fill="currentColor"/><circle cx="12" cy="12" r="7"/><path d="M12 1.5v2M12 20.5v2M1.5 12h2M20.5 12h2"/></svg></i><b>One tap per shot</b><span>A big counter with custom haptics.</span></div>
+        <div class="feat"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V3"/><path d="M6 4l11 4-11 4"/><path d="M3 21h8"/></svg></i><b>9 or 18 holes</b><span>Pick your round length when you start.</span></div>
+        <div class="feat"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg></i><b>Name the course</b><span>Speak the course name with dictation, or type it.</span></div>
+        <div class="feat"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></i><b>Save and resume</b><span>Save and exit mid-round, then resume right where you left off.</span></div>
+        <div class="feat"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></i><b>Illustrated scorecards</b><span>A beautiful illustrated scorecard for every round.</span></div>
+        <div class="feat"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></i><b>Share in a tap</b><span>Send it by Messages or Mail.</span></div>
       </div>
     </div>
   </section>
